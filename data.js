@@ -7,7 +7,7 @@ export const RESP = [
  { id: "pm", ic: "🧭", t: "Project Management & Team Leadership",
   brief: "I run Zoho projects end to end as project manager and team lead: planning, delivery, reviews and stakeholder updates.",
   pts: ["Plan scope, milestones and resourcing", "Lead and mentor the delivery team"],
-  overview: "At Techworks Talent I own Zoho projects from kickoff to go-live, acting as both project manager and team lead, so clients get one accountable owner and the team gets clear direction.",
+  overview: "At Techworkstalent I own Zoho projects from kickoff to go-live, acting as both project manager and team lead, so clients get one accountable owner and the team gets clear direction.",
   does: ["Plan scope, milestones and resourcing for Zoho implementations", "Lead and mentor developers: assign work, run solution and code reviews", "Run status calls and keep stakeholders informed on progress, risks and decisions", "Track risks, open items and change requests so nothing slips", "Own go-live readiness: UAT, training, hand-over and support"],
   process: [["Kickoff", "Align on goals, stakeholders, success criteria and ways of working."], ["Plan", "Break scope into phases, estimate effort and agree the timeline."], ["Build", "Deliver in short cycles with regular demos and reviews."], ["Validate", "Support UAT, fix issues and confirm sign-off."], ["Go-live", "Cut over, train users, hand over and stay on for support."]],
   tools: ["Zoho Projects", "Zoho CRM", "RACI", "Risk log", "Timeline / Gantt", "Agile (Scrum)"],
@@ -43,7 +43,7 @@ export const RESP = [
 ];
 
 export const EXP = [
- { id: "tw", pos: "Senior Zoho Developer", co: "Techworks Talent", loc: "Chennai", dur: "Current role", cur: true,
+ { id: "tw", pos: "Senior Zoho Developer", co: "Techworkstalent", loc: "Chennai", dur: "Current role", cur: true,
   brief: "Project manager and team lead for Zoho engagements, covering blueprinting, solutioning, client communication, Ideabox AI integration and extension development.",
   hl: ["Manage Zoho projects as project manager and team lead", "Own blueprinting, scope of work and solutioning", "Integrate Ideabox AI with Zoho and build extensions"],
   all: ["Manage Zoho projects, acting as project manager and team lead", "Handle blueprinting, scope of work, solutioning and end-to-end development", "Facilitate client communication and integrate Ideabox AI with Zoho", "Develop Zoho extensions"],
