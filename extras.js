@@ -31,7 +31,7 @@ export function patchData(EXP, CATS) {
 /* Role section (overall outline + growth ladder)                      */
 /* ------------------------------------------------------------------ */
 const ROLES = [
-  { now: true, per: "Now", t: "Senior Zoho Developer", co: "Techworks Talent, Chennai", p: "Project manager and team lead for Zoho engagements: blueprint, scope, solutioning, client communication, Ideabox AI integration and extension development.", id: "tw", ic: "🧭" },
+  { now: true, per: "Now", t: "Senior Zoho Developer", co: "Techworkstalent, Chennai", p: "Project manager and team lead for Zoho engagements: blueprint, scope, solutioning, client communication, Ideabox AI integration and extension development.", id: "tw", ic: "🧭" },
   { per: "Nov 2025 - Oct 2026", t: "Zoho One Developer", co: "ASM Process Automation", p: "Process automation across Zoho One for clients in India, UAE, Saudi Arabia and Oman, plus a 4+ TB Files.com to WorkDrive migration engine.", id: "asm", ic: "⚙️" },
   { per: "Mar 2023 - Oct 2025", t: "Lead Developer & Full-Stack Developer", co: "Nexivo, Zoho Premium Partner", p: "Grew from Technical Developer to Senior Developer to Lead Developer of the product team. Built ZoomBackup.cloud and the Zoho extension portfolio.", id: "nx", ic: "🚀" }
 ];
