@@ -58,16 +58,16 @@ export function footerHTML() {
   <div class="ft4-act"><a class="btn ft4-b1" href="${wa}" ${EXT}>${I.wa}<span>Chat on WhatsApp</span></a><a class="btn ft4-b2" href="mailto:${MAIL}">${I.mail}<span>Send an email</span></a></div></section>
  <div class="ft4-g">
   <div class="ft4-me"><span class="ph-lock ft4-av" data-protect><img src="${photo}" alt="Tadi Ganesh" width="96" height="96" loading="lazy" decoding="async" draggable="false" oncontextmenu="return false"></span>
-   <div class="ft4-id"><p class="ft4-n">Tadi Ganesh</p><p class="ft4-r">Senior Zoho Developer</p><p class="ft4-w">${I.pin}<span>Techworks Talent, Chennai</span></p></div>
+   <div class="ft4-id"><p class="ft4-n">Tadi Ganesh</p><p class="ft4-r">Senior Zoho Developer</p><p class="ft4-w">${I.pin}<span>Techworkstalent, Chennai</span></p></div>
    <p class="ft4-bio">Zoho projects, blueprints, extensions and Ideabox AI integration. Web Wizard Award winner as Lead Developer at Nexivo.</p>
-   <div class="ft4-s"><a href="https://www.linkedin.com/in/tadi-ganesh-b1a600238" ${EXT} aria-label="LinkedIn">${I.linkedin}</a><a href="https://github.com/GaneshTadi" ${EXT} aria-label="GitHub">${I.github}</a><a href="${wa}" ${EXT} aria-label="WhatsApp">${I.wa}</a><a href="mailto:${MAIL}" aria-label="Email">${I.mail}</a></div></div>
+   <div class="ft4-s"><a href="https://www.linkedin.com/in/ganesh-tadi-3678b81a7/" ${EXT} aria-label="LinkedIn">${I.linkedin}</a><a href="https://github.com/GaneshTadi" ${EXT} aria-label="GitHub">${I.github}</a><a href="${wa}" ${EXT} aria-label="WhatsApp">${I.wa}</a><a href="mailto:${MAIL}" aria-label="Email">${I.mail}</a></div></div>
   <nav class="ft4-l" aria-label="Quick links"><p class="ft4-h">Explore</p><ul>${ql.map(([k, t]) => `<li><a href="index.html#${k}">${t}</a></li>`).join("")}</ul></nav>
   <div class="ft4-l"><p class="ft4-h">Get in touch</p><ul><li><a href="mailto:${MAIL}">${I.mail}<span>${MAIL}</span></a></li><li><a href="${wa}" ${EXT}>${I.wa}<span>${WA_DISPLAY} (WhatsApp)</span></a></li><li><a href="tel:+${WA_NUMBER}">${I.phone}<span>Call ${WA_DISPLAY}</span></a></li></ul>
-   <p class="ft4-h ft4-h2">Where I have worked</p><ul><li><a href="detail.html?type=exp&amp;id=tw">${I.building}<span>Techworks Talent, Chennai</span></a></li><li><a href="detail.html?type=exp&amp;id=asm">${I.building}<span>ASM Process Automation</span></a></li><li><a href="detail.html?type=exp&amp;id=nx">${I.building}<span>Nexivo, Hyderabad</span></a></li></ul></div>
+   <p class="ft4-h ft4-h2">Where I have worked</p><ul><li><a href="detail.html?type=exp&amp;id=tw">${I.building}<span>Techworkstalent, Chennai</span></a></li><li><a href="detail.html?type=exp&amp;id=asm">${I.building}<span>ASM Process Automation</span></a></li><li><a href="detail.html?type=exp&amp;id=nx">${I.building}<span>Nexivo, Hyderabad</span></a></li></ul></div>
  </div>
  <ul class="ft4-st" aria-label="Career highlights">${stats.map(([n, l]) => `<li><b data-cu="${esc(n)}">${esc(n)}</b><span>${l}</span></li>`).join("")}</ul>
 </div>
-<div class="wrap ft4-bar"><p>&copy; ${new Date().getFullYear()} Tadi Ganesh &middot; Senior Zoho Developer, Techworks Talent, Chennai</p><button type="button" class="ft4-top" data-top>${I.up}<span>Back to top</span></button></div>`;
+<div class="wrap ft4-bar"><p>&copy; ${new Date().getFullYear()} Tadi Ganesh &middot; Senior Zoho Developer, Techworkstalent, Chennai</p><button type="button" class="ft4-top" data-top>${I.up}<span>Back to top</span></button></div>`;
 }
 
 /* ---------------- Mobile: horizontal section chips under the hero ---------------- */

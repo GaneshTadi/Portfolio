@@ -86,13 +86,13 @@ export function renderFooter() {
   host.innerHTML = `<div class="ft2-wave" aria-hidden="true"><svg viewBox="0 0 1440 44" preserveAspectRatio="none"><path d="M0 22C180 0 360 44 540 22S900 0 1080 22 1260 44 1440 22V44H0z"/></svg></div>
 <div class="wrap ft2-g">
  <div class="ft2-b"><button type="button" class="lz blink" data-zoom="public/images/projects/logos/brandlogo.png" data-alt="Tadi Ganesh brand logo" aria-label="View brand logo larger"><img src="images/brandlogo.png" alt="" width="52" height="48"></button>
-  <p class="ft2-n">Tadi Ganesh</p><p>Senior Zoho Developer at Techworks Talent, Chennai. Zoho projects, blueprints, extensions and Ideabox AI integration.</p>
-  <div class="ft2-s"><a href="https://www.linkedin.com/in/tadi-ganesh-b1a600238" ${ext} aria-label="LinkedIn">${I.linkedin}</a><a href="https://github.com/GaneshTadi" ${ext} aria-label="GitHub">${I.github}</a><a href="${wa}" ${ext} aria-label="WhatsApp">${I.wa}</a><a href="mailto:${mail}" aria-label="Email">${I.mail}</a></div></div>
+  <p class="ft2-n">Tadi Ganesh</p><p>Senior Zoho Developer at Techworkstalent, Chennai. Zoho projects, blueprints, extensions and Ideabox AI integration.</p>
+  <div class="ft2-s"><a href="https://www.linkedin.com/in/ganesh-tadi-3678b81a7/" ${ext} aria-label="LinkedIn">${I.linkedin}</a><a href="https://github.com/GaneshTadi" ${ext} aria-label="GitHub">${I.github}</a><a href="${wa}" ${ext} aria-label="WhatsApp">${I.wa}</a><a href="mailto:${mail}" aria-label="Email">${I.mail}</a></div></div>
  <nav class="ft2-l" aria-label="Quick links"><p class="ft2-h">Quick links</p><ul>${ql.map(([k, t]) => `<li><a href="index.html#${k}">${t}</a></li>`).join("")}</ul></nav>
- <div class="ft2-l"><p class="ft2-h">Contact</p><ul><li><a href="mailto:${mail}">${I.mail}${mail}</a></li><li><a href="${wa}" ${ext}>${I.wa}${WA_DISPLAY} (WhatsApp)</a></li><li><a href="tel:+${WA_NUMBER}">${I.phone}Call ${WA_DISPLAY}</a></li><li><a href="index.html#contact">${I.pin}Techworks Talent, Chennai</a></li></ul></div>
- <div class="ft2-l"><p class="ft2-h">Where I have worked</p><ul><li><a href="detail.html?type=exp&id=tw">${I.building}Techworks Talent, Chennai</a></li><li><a href="detail.html?type=exp&id=asm">${I.building}ASM Process Automation, Hyderabad</a></li><li><a href="detail.html?type=exp&id=nx">${I.building}Nexivo, Hyderabad</a></li></ul></div>
+ <div class="ft2-l"><p class="ft2-h">Contact</p><ul><li><a href="mailto:${mail}">${I.mail}${mail}</a></li><li><a href="${wa}" ${ext}>${I.wa}${WA_DISPLAY} (WhatsApp)</a></li><li><a href="tel:+${WA_NUMBER}">${I.phone}Call ${WA_DISPLAY}</a></li><li><a href="index.html#contact">${I.pin}Techworkstalent, Chennai</a></li></ul></div>
+ <div class="ft2-l"><p class="ft2-h">Where I have worked</p><ul><li><a href="detail.html?type=exp&id=tw">${I.building}Techworkstalent, Chennai</a></li><li><a href="detail.html?type=exp&id=asm">${I.building}ASM Process Automation, Hyderabad</a></li><li><a href="detail.html?type=exp&id=nx">${I.building}Nexivo, Hyderabad</a></li></ul></div>
 </div>
-<div class="wrap ft2-bar"><p>&copy; ${new Date().getFullYear()} Tadi Ganesh &middot; Senior Zoho Developer, Techworks Talent, Chennai</p><button type="button" class="ft2-top" data-top>${I.up}Back to top</button></div>`;
+<div class="wrap ft2-bar"><p>&copy; ${new Date().getFullYear()} Tadi Ganesh &middot; Senior Zoho Developer, Techworkstalent, Chennai</p><button type="button" class="ft2-top" data-top>${I.up}Back to top</button></div>`;
 }
 
 export function initUI() { lightbox(); chat(); keys(); }

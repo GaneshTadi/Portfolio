@@ -46,7 +46,7 @@ export function patchData(EXP, CATS) {
 
 /* ---------- My role cards ---------- */
 const ROLES = [
-  { id: "tw", now: true, per: "Now", t: "Senior Zoho Developer", co: "Techworks Talent", loc: "Chennai", p: "Project manager and team lead for Zoho engagements: blueprint, scope, solutioning, client communication, Ideabox AI integration and extension development." },
+  { id: "tw", now: true, per: "Now", t: "Senior Zoho Developer", co: "Techworkstalent", loc: "Chennai", p: "Project manager and team lead for Zoho engagements: blueprint, scope, solutioning, client communication, Ideabox AI integration and extension development." },
   { id: "asm", per: "Nov 2025 - Oct 2026", t: "Zoho One Developer", co: "ASM Process Automation", loc: "Hyderabad, India", p: "Process automation across Zoho One for clients in India, UAE, Saudi Arabia and Oman, plus a 4+ TB Files.com to WorkDrive migration engine." },
   { id: "nx", per: "Feb 2023 - Oct 2025", t: "Lead Developer & Full-Stack Developer", co: "Nexivo, Zoho Premium Partner", loc: "Hyderabad, India", p: "Grew from Technical Developer to Senior Developer to Lead Developer of the product team. Built ZoomBackup.cloud and the Zoho extension portfolio." }
 ];
