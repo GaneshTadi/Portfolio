@@ -80,3 +80,16 @@
    could never move it. Scale the image to 88% and nudge it down 6% so the head sits centred with even space. */
 .pcard .ph-lock.avt{background:#fff}
 .pcard .ph-lock.avt img{width:88%;height:88%;margin:6% 6% 0;object-fit:cover;object-position:center top}
+
+/* ---------- 5. Awards & Certification: Zoho Creator certificate (portrait image) ---------- */
+.aw-zc{margin-top:1.4rem}
+.aw-zc .aw-cb img{aspect-ratio:auto;object-fit:contain;height:auto}
+.aw-zc .aw-cert{max-width:420px;margin:0 auto;width:100%}
+@media(min-width:900px){
+  .aw-zc{grid-template-columns:minmax(0,1fr) minmax(0,380px);grid-template-areas:"main cert";align-items:center}
+  .aw-zc .aw-main{grid-area:main}
+  .aw-zc .aw-cert{grid-area:cert;max-width:380px;margin:0 0 0 auto}
+}
+@media(min-width:1180px){
+  .aw-zc{grid-template-columns:minmax(0,1fr) minmax(0,380px);grid-template-areas:"main cert"}
+}

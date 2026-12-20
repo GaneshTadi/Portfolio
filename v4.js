@@ -13,7 +13,8 @@ const EXT = 'target="_blank" rel="noopener noreferrer"';
 export function awardsHTML() {
   const photo = enc(PHOTO), award = enc(AWARD);
   const alt = "The Web Wizard Award certificate, Nexivo, 19 September 2025";
-  return `<div class="sh rv"><span class="eyebrow">Awards &amp; recognition</span><h2 id="awT">Web Wizard Award: Lead Developer at Nexivo</h2><p>Recognised by the CEO of Nexivo Consulting Pvt. Ltd. for the website work I led as Lead Developer.</p></div>
+  const zc = enc("public/images/projects/logos/Zoho Creator Certificate.jpg"), zalt = "Zoho Creator Certificate: Certified Zoho Developer";
+  return `<div class="sh rv"><span class="eyebrow">Awards &amp; Certification</span><h2 id="awT">Web Wizard Award: Lead Developer at Nexivo</h2><p>Recognised by the CEO of Nexivo Consulting Pvt. Ltd. for the website work I led as Lead Developer.</p></div>
 <div class="aw rv">
  <figure class="aw-me"><span class="ph-lock aw-ph" data-protect><img src="${photo}" alt="Tadi Ganesh, Senior Zoho Developer" width="400" height="400" loading="lazy" decoding="async" draggable="false" oncontextmenu="return false"></span>
   <figcaption><b>Tadi Ganesh</b><span>Lead Developer at Nexivo (Feb 2023 - Oct 2025)</span><em>${I.spark}<span>Web Wizard Award winner</span></em></figcaption></figure>
@@ -31,6 +32,16 @@ export function awardsHTML() {
   <button type="button" class="btn btn-p aw-btn" data-zoom="${award}" data-alt="${alt}" aria-label="View the award certificate larger">View certificate</button>
  </div>
  <figure class="aw-cert"><button type="button" class="lz aw-cb" data-zoom="${award}" data-alt="${alt}" aria-label="View the award certificate larger"><img src="${award}" alt="The Web Wizard Award certificate awarded to Ganesh Tadi, Lead Developer, by Nexivo Consulting Pvt. Ltd. on 19.09.2025, signed by Ramakrishna Karolla, CEO" width="1280" height="853" loading="lazy" decoding="async"></button><figcaption>Tap the certificate to view it full size</figcaption></figure>
+</div>
+<div class="aw aw-zc rv" id="zohoCert">
+ <div class="aw-main">
+  <span class="aw-badge">${I.spark}<span>Certification</span></span>
+  <h3>Certified Zoho Developer</h3>
+  <div class="aw-role" aria-label="Certification details"><span>${I.doc}Zoho Creator Certification</span></div>
+  <p>Certified as a Zoho Creator developer, validating hands-on skill in building custom applications, workflows and integrations on the Zoho platform.</p>
+  <button type="button" class="btn btn-p aw-btn" data-zoom="${zc}" data-alt="${zalt}" aria-label="View the Zoho Creator certificate larger">View certificate</button>
+ </div>
+ <figure class="aw-cert"><button type="button" class="lz aw-cb" data-zoom="${zc}" data-alt="${zalt}" aria-label="View the Zoho Creator certificate larger"><img src="${zc}" alt="Zoho Creator Certificate: Certified Zoho Developer" width="1242" height="1754" loading="lazy" decoding="async"></button><figcaption>Tap the certificate to view it full size</figcaption></figure>
 </div>`;
 }
 
@@ -38,7 +49,7 @@ export function awardsHTML() {
 export function footerHTML() {
   const host = document.getElementById("site-footer"); if (!host) return;
   const photo = enc(PHOTO), wa = waLink();
-  const ql = [["home", "Home"], ["role", "My Role"], ["what", "What I Do"], ["experience", "Experience"], ["awards", "Awards"], ["extensions", "Extensions"], ["projects", "Projects"], ["skills", "Skills"], ["contact", "Contact"]];
+  const ql = [["home", "Home"], ["role", "My Role"], ["what", "What I Do"], ["experience", "Experience"], ["awards", "Awards &amp; Certification"], ["extensions", "Extensions"], ["projects", "Projects"], ["skills", "Skills"], ["contact", "Contact"]];
   const stats = [["4+", "Years"], ["60+", "Extensions"], ["4", "Countries"], ["4+ TB", "Migrated"]];
   host.classList.remove("ft2"); host.classList.add("ft4");
   host.innerHTML = `<div class="ft4-wave" aria-hidden="true"></div>
@@ -60,7 +71,7 @@ export function footerHTML() {
 }
 
 /* ---------------- Mobile: horizontal section chips under the hero ---------------- */
-const SECS = [["role", "My Role"], ["what", "What I Do"], ["experience", "Experience"], ["awards", "Awards"], ["extensions", "Extensions"], ["projects", "Projects"], ["skills", "Skills"], ["contact", "Contact"]];
+const SECS = [["role", "My Role"], ["what", "What I Do"], ["experience", "Experience"], ["awards", "Awards &amp; Certification"], ["extensions", "Extensions"], ["projects", "Projects"], ["skills", "Skills"], ["contact", "Contact"]];
 export function initQuickJump() {
   const nav = document.getElementById("qj"); if (!nav) return;
   nav.innerHTML = SECS.map(([k, t]) => `<a href="#${k}" data-k="${k}">${t}</a>`).join("");
