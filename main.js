@@ -63,10 +63,10 @@ function home() {
     [I.mail, "Email", "ganeshtadi01@gmail.com", "mailto:ganeshtadi01@gmail.com", ""],
     [I.wa, "WhatsApp (opens a chat with a hello message)", WA_DISPLAY, waLink(), "cl-wa"],
     [I.phone, "Call", WA_DISPLAY, "tel:+916300395308", ""],
-    [I.linkedin, "LinkedIn", "tadi-ganesh", "https://www.linkedin.com/in/tadi-ganesh-b1a600238", ""],
+    [I.linkedin, "LinkedIn", "tadi-ganesh", "https://www.linkedin.com/in/ganesh-tadi-3678b81a7/", ""],
     [I.github, "GitHub", "GaneshTadi", "https://github.com/GaneshTadi", ""],
     [I.file, "Resume", "Open in Zoho WorkDrive", WD, ""],
-    [I.pin, "Based at", "Techworks Talent, Chennai", "", ""]
+    [I.pin, "Based at", "Techworkstalent, Chennai", "", ""]
   ].map(([i, l, v, h, c]) => { const inner = `<b>${i}</b><div><small>${l}</small><span>${v}</span></div>`; return h ? `<a class="cl rv ${c}" href="${h}"${h.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${inner}</a>` : `<div class="cl rv">${inner}</div>`; }).join("");
   $("form").addEventListener("submit", (e) => {
     e.preventDefault(); const f = new FormData(e.target);
